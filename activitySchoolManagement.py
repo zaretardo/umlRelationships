@@ -7,9 +7,13 @@ class Person:
         return self.__age
 
 
-person1 = Person("Lina", 20)
+class Student(Person):
+    def study(self):
+        print(self.name, "is studying")
 
-print("Name:", person1.name)
-print("Age:", person1.get_age())
 
-# get_age() safely accesses the private age
+student1 = Student("Lina", 20)
+
+print("Name:", student1.name)
+print("Age:", student1.get_age())
+student1.study()
