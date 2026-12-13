@@ -1,51 +1,10 @@
-from abc import ABC, abstractmethod
 
-# ABSTRACTION
-class Person(ABC):
-    def __init__(self, name, age):
-        self.name = name
-        self.__age = age
+# 1. Encapsulation protects private information like age.
 
-    # ENCAPSULATION
-    def get_age(self):
-        return self.__age
+# 2. Student inherits features and methods from Person.
 
-    @abstractmethod
-    def role(self):
-        pass
+# 3. role() produces different outputs for each class.
 
-# INHERITANCE
-class Student(Person):
-    def study(self):
-        print(self.name, "is studying")
+# 4. Person is abstract because it serves as a blueprint.
 
-    # POLYMORPHISM
-    def role(self):
-        print(self.name, "is a student")
-
-class Teacher(Person):
-    def teach(self):
-        print(self.name, "is teaching")
-
-    def role(self):
-        print(self.name, "is a teacher")
-
-class Principal(Person):
-    def manage_school(self):
-        print(self.name, "is managing the school")
-
-    def role(self):
-        print(self.name, "is the principal")
-
-
-student1 = Student("Lina", 20)
-teacher1 = Teacher("Mona", 30)
-principal1 = Principal("Mr. X", 55)
-
-people = [student1, teacher1, principal1]
-
-for person in people:
-    print("Name:", person.name)
-    print("Age:", person.get_age())
-    person.role()
-    print()
+# 5. The four pillars protect data, reuse code, allow different behaviors, and organize the program.
